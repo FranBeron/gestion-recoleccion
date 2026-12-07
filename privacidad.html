@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — Gestión de recolección</title>
+<meta name="description" content="Qué datos usa Gestión de recolección, para qué y dónde quedan.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="banda"><div class="in">
+  <a class="marca" href="index.html">Gestión de recolección</a>
+  <nav aria-label="Secciones"><a href="index.html">Inicio</a><a href="privacidad.html" aria-current="page">Privacidad</a></nav>
+</div></header>
+<main>
+  <h1>Política de privacidad</h1>
+  <p class="fecha">Vigente desde el 7 de diciembre de 2026.</p>
+
+  <p>Esta política explica qué información usa <b>Gestión de recolección</b> (en adelante, “el sistema”), para qué la usa y dónde queda. El sistema es una planilla de Google con un programa de Google Apps Script y una app web, que cada empresa usuaria instala en su propia cuenta de Google.</p>
+
+  <h2>Quién es el responsable del servicio</h2>
+  <p>Franco Berón, Uruguay. Contacto: <a href="mailto:franconahuelberongarcia@gmail.com">franconahuelberongarcia@gmail.com</a>.</p>
+
+  <h2>Lo principal</h2>
+  <div class="punto"><p>El sistema funciona dentro de la cuenta de Google de cada empresa. Los datos que se cargan (clientes, contratos, pagos, configuración) y los archivos que genera (PDF, respaldos) quedan en esa cuenta. El responsable del servicio <b>no recibe, no guarda y no tiene acceso</b> a esos datos, ni a los mails ni a los archivos de Drive de la empresa.</p></div>
+
+  <h2>Qué datos maneja el sistema y dónde quedan</h2>
+  <ul>
+    <li><b>Datos de la empresa y de sus clientes</b> (razón social, RUT, dirección, contacto, contratos, montos y pagos): los carga la propia empresa y se guardan en su planilla de Google.</li>
+    <li><b>Reportes y respaldos</b> (PDF del Control, Listado Cliente, estados de cuenta, respaldos del programa): se guardan en una carpeta del Google Drive de la empresa.</li>
+    <li><b>Correo electrónico</b>: los avisos y el envío del Listado a la Intendencia salen desde la cuenta de Google de la empresa, solo a las direcciones que la empresa configura.</li>
+    <li><b>Configuración y estado interno</b> (por ejemplo, el código de licencia y la versión instalada): se guardan en las propiedades del propio script, dentro de la cuenta de la empresa.</li>
+  </ul>
+
+  <h2>Qué información recibe el responsable del servicio</h2>
+  <p>Solo dos consultas técnicas, que hace el sistema automáticamente:</p>
+  <ul>
+    <li><b>Verificación de licencia</b>: cada pocas horas el sistema envía su <b>código de licencia</b> y recibe si el servicio está al día. Del lado del responsable se registra la fecha y hora de la última consulta de ese código.</li>
+    <li><b>Actualizaciones</b>: cuando la empresa decide actualizar, el sistema envía su código de licencia y descarga la versión nueva del programa.</li>
+  </ul>
+  <p>En ninguna de las dos se envían datos de clientes, pagos, mails ni archivos de la empresa.</p>
+
+  <h2>Permisos de Google que pide y para qué</h2>
+  <table>
+    <thead><tr><th style="width:38%">Permiso</th><th>Para qué se usa</th></tr></thead>
+    <tbody>
+      <tr><td>Ver y editar hojas de cálculo</td><td>Leer y actualizar la planilla de la empresa: Proveedores, Control, Pagos, Historial y Config.</td></tr>
+      <tr><td>Ver y administrar archivos de Google Drive</td><td>Crear la carpeta de reportes y guardar los PDF y los respaldos del programa.</td></tr>
+      <tr><td>Enviar correo en nombre de la cuenta</td><td>Mandar los avisos y el Listado Cliente a las direcciones que configura la empresa.</td></tr>
+      <tr><td>Conectarse a servicios externos</td><td>Exportar el Control a PDF, consultar la licencia, descargar actualizaciones y, si la empresa lo activa, mandar avisos por Telegram.</td></tr>
+      <tr><td>Ejecutar cuando la persona no está presente</td><td>El chequeo diario automático (vencimientos, cuotas y avisos).</td></tr>
+      <tr><td>Mostrar menús y ventanas en la planilla</td><td>El menú del sistema y el panel dentro de Google Sheets.</td></tr>
+      <tr><td>Ver la dirección de correo de la cuenta</td><td>Mostrar con qué cuenta está funcionando el sistema y proponerla como destinataria de los avisos.</td></tr>
+      <tr><td>Administrar proyectos e implementaciones de Apps Script</td><td>Instalar las actualizaciones en el propio script de la empresa, sin que nadie más entre a su cuenta.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Uso limitado de los datos de Google</h2>
+  <p>El uso que hace el sistema de la información recibida de las API de Google cumple con la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de API de Google</a>, incluidos los requisitos de Uso Limitado. Los datos se usan solo para las funciones descritas arriba. No se venden, no se usan para publicidad, no se usan para entrenar modelos de inteligencia artificial y no se comparten con terceros.</p>
+
+  <h2>Servicios de terceros</h2>
+  <ul>
+    <li><b>Google</b>: el sistema funciona sobre Google Sheets, Drive, Gmail y Apps Script, bajo los términos y la política de privacidad de Google.</li>
+    <li><b>Telegram</b> (opcional): si la empresa lo activa, el texto de los avisos se envía al chat de Telegram que ella configure.</li>
+    <li><b>WhatsApp</b> (opcional): compartir un estado de cuenta abre WhatsApp en el dispositivo de la persona, que decide si lo envía.</li>
+  </ul>
+
+  <h2>Conservación y eliminación</h2>
+  <p>Los datos quedan en la cuenta de Google de la empresa mientras ella los conserve. Para eliminarlos alcanza con borrar la planilla y su carpeta de reportes. Si el servicio se suspende, la empresa sigue teniendo acceso a su planilla y a sus datos.</p>
+  <p>Para quitarle al sistema los permisos de la cuenta: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> → Gestión de recolección → Quitar acceso. Del lado del responsable, la licencia y el registro de la última consulta se borran a pedido, escribiendo al mail de contacto.</p>
+
+  <h2>Datos personales de terceros</h2>
+  <p>La empresa usuaria es responsable de los datos de sus propios clientes que carga en el sistema, de acuerdo con la Ley N.º 18.331 de Protección de Datos Personales de Uruguay.</p>
+
+  <h2>Cambios en esta política</h2>
+  <p>Si la política cambia, se publica en esta misma página con la nueva fecha de vigencia.</p>
+
+  <h2>Contacto</h2>
+  <p>Consultas sobre privacidad: <a href="mailto:franconahuelberongarcia@gmail.com">franconahuelberongarcia@gmail.com</a>.</p>
+</main>
+<footer><div class="in"><a href="index.html">Inicio</a></div></footer>
+</body>
+</html>
